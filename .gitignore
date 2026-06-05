@@ -1,0 +1,13 @@
+# Claude Code internal files
+.claude/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+/dist/
+/build/
+*.spec
+
+# Temp files
+*.tmp
